@@ -28,7 +28,9 @@ paths are relative to the current working directory.
 1. Start the API:
 
    ```powershell
-   .\.venv\Scripts\python.exe -m uvicorn fastapi_routes:app --host 127.0.0.1 --port 8000
+   1. Scrap_countries.py
+   2. database_creation.py
+   3. fastapi_routes.py
    ```
 
    Open `http://127.0.0.1:8000/docs` for the interactive API documentation.
