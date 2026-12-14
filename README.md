@@ -51,7 +51,7 @@ paths are relative to the current working directory.
 
    The server writes the data to `received_data.csv`, replacing any existing
    file of that name. HTTP uses TCP and the server uses UDP, so both can use
-   port 8000.
+   port 8000.<br>
    '''
     find the process id of the process using the port
     netstat -ano | findstr :8000
